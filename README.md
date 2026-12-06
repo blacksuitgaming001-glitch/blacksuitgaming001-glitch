@@ -1,10 +1,10 @@
 # Black Suit Gaming
 
-One-person game studio with a team of AI agents on Grok Bot. A COO agent leads specialist bots for software, research, hardware, revenue, and legal.
+One-person game studio using AI agents. A COO agent leads specialist bots for software, research, hardware, revenue, and legal.
 
-## The Adventures of Cheesy Joe 🧀
+## Adventures of Cheesy Joe 🧀
 
-A pixel-art platformer with flight stages and boss fights, built in Godot 4. Alpha build 7 is in testing now. The source is private.
+A pixel-art platformer with flight stages and boss fights, built in Godot 4. Alpha build 7 is the current alpha build. The game is in alpha. No public build is available yet. The source is private.
 
 [See the build 7 reveal on X](https://x.com/BlackSuitGamin1/status/2129234831120720256)
 
@@ -18,7 +18,7 @@ Builds ran from a playable Act 1–3 demo on Nov 21, 2026, through alpha build 7
 - **Builds 2–4 (Nov 28, 2026)** — Campaign levels, bosses, systems, two art passes, and an in-game bug reporter.
 - **Build 5 (Nov 28, 2026, 9:11 PM)** — Crash fix, boss finishers, a coins check, tester upload, and a full ending.
 - **Build 6 (Nov 28, 2026, 10:09 PM)** — Live tester upload, a charge beam, flight feel, and flamethrower sound.
-- **Build 7 alpha (Dec 4–5, 2026)** — First alpha. Fixed all 11 tester reports from build 6, then rebalanced combat (including the flamethrower and slower boss attacks). Act 4 and 5 rooms each got their own look, acts 2 and 3 received time-of-day lighting, and story intros were expanded. A later grounding pass seated lamps, hydrants, flags, and other props on the floor (106 problems found across 45 levels, then reduced to 0). Floor decals were flattened so they no longer stood upright. The latest export is from Dec 5, 2026, 12:43 AM.
+- **Build 7 alpha (Dec 4–5, 2026)** — First alpha. Fixed all 11 issues reported on build 6, then rebalanced combat (including the flamethrower and slower boss attacks). Act 4 and 5 rooms each got their own look, acts 2 and 3 received time-of-day lighting, and story intros were expanded. A later grounding pass seated lamps, hydrants, flags, and other props on the floor (many prop-placement issues fixed). Floor decals were flattened so they no longer stood upright. The latest export is from Dec 5, 2026, 12:43 AM.
 
 | Title menu, build 3 (Nov 28) | Title menu, build 7 (Dec 4) |
 | --- | --- |
@@ -30,7 +30,7 @@ Builds ran from a playable Act 1–3 demo on Nov 21, 2026, through alpha build 7
 
 ### Screenshots
 
-Footage is from alpha builds and is work in progress, not final.
+Footage is from alpha builds and is work in progress, not final. Some backgrounds, music, and enemy, boss, and portrait art were made with generative AI.
 
 #### UI and story
 
