@@ -1,6 +1,6 @@
 # Black Suit Gaming
 
-One-person game studio using AI agents. A COO agent leads specialist bots for software, research, hardware, revenue, and legal.
+One-person game studio working with a team of AI agents on Grok Bot. A COO agent leads specialist bots for software, research, hardware, revenue, and legal.
 
 ## Adventures of Cheesy Joe 🧀
 
@@ -67,6 +67,13 @@ Footage is from alpha builds and is work in progress, not final. Some background
 | ![Flight level versus the cheese mothership](screenshots/flight/flight-mothership.png) | ![Flight boss attack](screenshots/flight/flight-boss-attack.png) |
 | City flight stage | Night flight stage |
 | ![City flight stage](screenshots/flight/flight-city.png) | ![Night flight stage](screenshots/flight/flight-night.png) |
+
+## Credits
+
+- Created by Black Suit Gaming with a team of AI agents on Grok Bot.
+- Built with the [Godot Engine](https://godotengine.org) (MIT license).
+- Music made with [Suno](https://suno.com).
+- Some backgrounds and enemy, boss, and portrait art were made with generative AI tools.
 
 ## Also in the works
 
